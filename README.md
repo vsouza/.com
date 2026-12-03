@@ -1,8 +1,10 @@
 # vsouza.com
 
-My personal website, enjoy :)
+Personal site and online resume of Vinicius Souza, backend engineer.
 
-<img src="screenshot.png">
+Static page served by GitHub Pages: `index.html`, self-hosted fonts in `fonts/`, and the resume at `resume.pdf`.
+
+<img src="screenshot.jpg">
 
 ## License
 

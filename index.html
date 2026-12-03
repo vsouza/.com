@@ -1,109 +1,302 @@
-<html>
-    <head>
-        <meta charset='utf-8' />
-        <meta property="og:title" content="Vinicius Souza"/>
-        <meta property="og:image" content="https://scontent-grt2-1.xx.fbcdn.net/hphotos-xtf1/t31.0-8/12697325_10153870579830930_6183624299186849068_o.jpg"/>
-        <meta property="og:site_name" content="@vsouza"/>
-        <meta property="og:description" content="say hi"/>
-        <title>Vinicius Souza | Software Engineer</title>
-        <meta content="width=device-width, initial-scale=1" name="viewport">
-        <meta content="Vinicius Souza – Contact" property="og:title">
-        <meta content="https://uploads-ssl.webflow.com/5343bca08039b78d170002c4/627ccb7d6e911ecb3413a23c_laurenwaller-portfolio.jpg" property="og:image">
-        <meta content="Vinicius Souza – Contact" property="twitter:title">
-        <meta content="https://uploads-ssl.webflow.com/5343bca08039b78d170002c4/627ccb7d6e911ecb3413a23c_laurenwaller-portfolio.jpg" property="twitter:image">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@300;400;500&display=swap" rel="stylesheet">
-        <link href="css/style.css" rel="stylesheet">
-    </head>
-    <body>
-        <div id="content">
-            <div class="first-level-identation naked-code">&lt;body&gt;</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinicius Souza</title>
+<meta name="description" content="Vinicius Souza is a backend engineer with 11+ years building high-availability distributed systems in Go, Ruby and Elixir.">
+<link rel="canonical" href="https://vsouza.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0b0a">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://vsouza.com/">
+<meta property="og:title" content="Vinicius Souza · Backend Engineer">
+<meta property="og:description" content="Backend engineer with 11+ years building high-availability distributed systems in Go, Ruby and Elixir. Open to remote and relocation.">
+<meta property="og:image" content="https://vsouza.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/dmmono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/dmmono-500.woff2) format("woff2");font-weight:500;font-display:swap}
 
-            <!-- SECTION WHO AM I-->
-            <div class="second-level-identation naked-code">&lt;h1 id="who-am-i"&gt;</div>
-            <section id="title">
-                <h1 class="third-level-identation">Vinicius Souza</h1>
-            </section>
-            <div class="second-level-identation naked-code">&lt;/h1&gt;</div>
-            <div class="second-level-identation naked-code">&lt;p id="what-im-doing"&gt;</div>
-            <p id="description" class="third-level-identation">
-                Staff Engineer @ iFood | Chaos Engineer & System Resilience | ex-Globo <br />
-                Currently employed full-time as a Staff Software Engineer at <a href="https://institucional.ifood.com.br/?utm_source=site_ifood" target="_blank">iFood.</a>
-            </p>
-            <div class="second-level-identation naked-code">&lt;/p&gt;</div>
+:root{
+  /* layout: portrait pinned on the left, lit by the pointer; the CV scrolls on the right */
+  color-scheme:dark;
+  --night:#0b0b0a;      /* page */
+  --panel:#141412;      /* raised surfaces */
+  --line:#2a2925;       /* hairlines */
+  --bone:#ece7dc;       /* primary text */
+  --ash:#9b968a;        /* secondary text */
+  --light:#f1e2a0;      /* the projector light: single accent */
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night);scroll-behavior:smooth}
+body{background:var(--night);color:var(--bone);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--light);outline-offset:3px;border-radius:2px}
+::selection{background:var(--light);color:var(--night)}
 
-            <!-- SECTION MY PROFILE-->
-            <div class="second-level-identation naked-code">&lt;h3 id="which-is-my-profile"&gt;</div>
-            <section id="section-title">
-                <h3 class="third-level-identation">A software Engineer without barriers.</h3>
-            </section>
-            <div class="second-level-identation naked-code">&lt;/h3&gt;</div>
-            <div class="second-level-identation naked-code">&lt;p id="what-i-did"&gt;</div>
-            <p id="description" class="third-level-identation">
-                Experienced software developer with a diverse background spanning ecommerce, ETL, API development, video and audio streaming,  <br />
-                Content Delivery Networks, and seamless integration of external services. <br />
-                Proficient in articulating intricate technical requirements to non-technical stakeholders, fostering clear communication between technical and product teams. <br />
-                <br />
-                Continuously seeking substantial challenges within high-availability backend systems that make a tangible, <br />
-                positive impact on people's lives. Embraces versatility, leveraging experiences across varied domains to bring forth innovative solutions. <br />
-                Thrives in collaborative environments, contributing creative ideas and evolving alongside teams to achieve collective goals. <br />
+.shell{display:grid;grid-template-columns:minmax(320px,41%) 1fr;min-height:100%}
 
-            </p>
-            <div class="third-level-identation naked-code">&lt;a href="www.linkedin.com/in/iamvsouza" target="_blank"&gt;</div>
-            <a href="https://www.linkedin.com/in/iamvsouza" target="_blank"><button class="third-level-identation">My Linkedin</button></a>
-            <div class="third-level-identation naked-code">&lt;/a&gt;</div>
-            <div class="second-level-identation naked-code">&lt;/p&gt;</div>
+/* ---------- portrait ---------- */
+.portrait{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;background:#000;--mx:47%;--my:36%}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.portrait .dim{filter:brightness(.62) contrast(1.05)}
+.portrait .lit{filter:brightness(1.3) contrast(1.08);
+  -webkit-mask-image:radial-gradient(circle 240px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.55) 45%,transparent 100%);
+          mask-image:radial-gradient(circle 240px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.55) 45%,transparent 100%)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,10,.92) 0%,rgba(11,11,10,0) 34%),linear-gradient(to right,rgba(11,11,10,0) 80%,rgba(11,11,10,.55) 100%);pointer-events:none}
+.caption{position:absolute;left:28px;right:28px;bottom:26px;z-index:2;display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--bone)}
+.caption .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--light);margin-right:8px;transform:translateY(-1px)}
+.caption span{white-space:nowrap}
 
-            <!-- SECTION MY CONTRIBUTIONS-->
-            <div class="second-level-identation naked-code">&lt;h3 id="where-i-contribute"&gt;</div>
-            <section id="section-title">
-                <h3 class="third-level-identation">Distinct Open Source contributor profile.</h3>
-            </section>
-            <div class="second-level-identation naked-code">&lt;/h3&gt;</div>
-            <div class="second-level-identation naked-code">&lt;p id="how-i-contributed"&gt;</div>
-            <p id="description" class="third-level-identation">
-                With over 50,000 stars in my OSS projects and nearly 1,500 followers on <a href="https://github.com/vsouza" target="_blank">Github, </a> <br />
-                I've spearheaded a thriving community among iOS developers through the creation of the  <a href="https://awesomeios.dev" target="_blank">Awesome iOS project.</a> <br />
-                My contributions extend beyond this, as my Docker images have garnered over 800,000 pulls on <a href="https://hub.docker.com/u/vsouza" target="_blank">Docker Hub.</a> <br />
-                <br />
-                Moreover, I actively contribute to various projects on Github, providing substantial support and enhancements that benefit developers globally. <br />
-                Additionally, my <a href="https://github.com/vsouza?tab=repositories&q=&type=&language=go&sort=" target="_blank">Golang skeleton projects</a> serve as a cornerstone, aiding developers in their daily endeavors.<br />
-            </p>
-            <div class="third-level-identation naked-code">&lt;a href="https://github.com/vsouza" target="_blank"&gt;</div>
-            <a href="https://github.com/vsouza" target="_blank"><button class="third-level-identation">My Github</button></a>
-            <div class="third-level-identation naked-code">&lt;/a&gt;</div>
-            <div class="second-level-identation naked-code">&lt;/p&gt;</div>
+/* ---------- content ---------- */
+main{padding:clamp(40px,7vw,96px) clamp(20px,6vw,88px) 72px;min-width:0}
+.col{max-width:680px;display:flex;flex-direction:column;gap:72px}
 
-            <!-- SECTION LESSONS LEARNED-->
-            <div class="second-level-identation naked-code">&lt;h3 id="what-i-learned"&gt;</div>
-            <section id="section-title">
-                <h3 class="third-level-identation">A high skilled backend Software Engineer.</h3>
-            </section>
-            <div class="second-level-identation naked-code">&lt;/h3&gt;</div>
-            <div class="second-level-identation naked-code">&lt;p id="how-i-used-my-learn"&gt;</div>
-            <p id="description" class="third-level-identation">
-                Versatile backend developer proficient in a spectrum of languages including Golang, Python, Ruby, and PHP (holding certification as a Zend Certified PHP Engineer). <br />
-                My expertise spans across cloud environments such as GCP, alongside adeptness in AWS and on-premises frameworks like Apache Cloudstack. <br />
-                <br />
-                My extensive repertoire encompasses diverse database management, encompassing MongoDB, MySQL, Cassandra, and BigQuery. <br />
-                I excel in cache techniques, having honed my skills as a CDN Developer and backend specialist proficient in configuring Redis and Nginx Proxy cache setups. <br />
-                I navigate provisioning tools effortlessly, boasting adeptness in Kubernetes, Docker, Terraform, and Puppet. <br />
-                My experience reflects a commitment to continuous learning, allowing me to swiftly adapt to new technologies and complexities in the ever-evolving landscape of backend development. <br />
-            </p>
-            <div class="third-level-identation naked-code">&lt;a href="https://vsouza.com/resume.pdf" target="_blank"&gt;</div>
-            <a href="https://github.com/vsouza/.com/blob/gh-pages/Vinicius_Souza_resume.pdf" target="_blank"><button class="third-level-identation">My Resume</button></a>
-            <div class="third-level-identation naked-code">&lt;/a&gt;</div>
-            <div class="second-level-identation naked-code">&lt;/p&gt;</div>
-            <div class="first-level-identation naked-code">&lt;/body&gt;</div>
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ash)}
+.eyebrow b{font-weight:500;color:var(--light);margin-right:10px}
+
+.intro{display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--display);font-weight:600;font-stretch:88%;font-size:clamp(52px,7.4vw,104px);line-height:.92;letter-spacing:-.035em;text-wrap:balance}
+h1 span{display:block;color:var(--light)}
+.role{font-family:var(--display);font-weight:400;font-size:clamp(20px,2.1vw,26px);line-height:1.25;letter-spacing:-.01em}
+.role small{display:block;font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--ash);margin-top:8px}
+.lead{font-size:18.5px;line-height:1.65;color:var(--bone);max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.links a{display:inline-block;font-family:var(--mono);font-size:13px;text-decoration:none;padding:9px 14px;border:1px solid var(--line);border-radius:999px;transition:border-color .15s,color .15s}
+.links a:hover{border-color:var(--light);color:var(--light)}
+.links a.primary{background:var(--light);border-color:var(--light);color:var(--night);font-weight:500}
+.links a.primary:hover{color:var(--night);filter:brightness(1.06)}
+
+section{display:flex;flex-direction:column;gap:26px}
+h2{font-family:var(--display);font-weight:500;font-stretch:90%;font-size:clamp(28px,3vw,38px);letter-spacing:-.025em;line-height:1.05;margin-top:-14px}
+
+/* experience */
+.jobs{display:flex;flex-direction:column}
+.job{display:grid;grid-template-columns:104px 1fr;gap:6px 22px;padding:26px 0;border-top:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.when{font-family:var(--mono);font-size:13px;color:var(--ash);padding-top:5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.job.now .when{color:var(--light)}
+.job h3{font-family:var(--display);font-weight:500;font-size:21px;letter-spacing:-.015em;line-height:1.25}
+.org{color:var(--ash);font-size:15.5px;margin-top:2px}
+.job ul{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:9px}
+.job li{position:relative;padding-left:20px;font-size:16px;line-height:1.55;color:#d8d3c8}
+.job li::before{content:"";position:absolute;left:0;top:.78em;width:10px;height:1px;background:var(--ash)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-family:var(--mono);font-size:11.5px;padding:3px 9px;border-radius:4px;background:var(--panel);border:1px solid var(--line);color:var(--ash)}
+
+/* strengths */
+.edges{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.edge{background:var(--night);padding:22px 22px 24px}
+.edge h3{font-family:var(--display);font-weight:500;font-size:18.5px;letter-spacing:-.01em;line-height:1.25;margin-bottom:6px}
+.edge p{font-size:15.5px;line-height:1.55;color:var(--ash)}
+
+/* stack */
+.stack{display:grid;grid-template-columns:104px 1fr;gap:14px 22px;border-top:1px solid var(--line);padding-top:24px}
+.stack dt{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ash);padding-top:4px}
+.stack dd{font-size:16px;line-height:1.55}
+
+/* misc */
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px;border-top:1px solid var(--line);padding-top:24px}
+.trio h3{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--light);margin-bottom:10px}
+.trio p{font-size:15.5px;line-height:1.5}
+.trio p + p{margin-top:10px}
+.trio small{display:block;color:var(--ash);font-size:14px}
+
+.contact{border-top:1px solid var(--line);padding-top:36px;gap:18px}
+.contact .big{font-family:var(--display);font-weight:500;font-stretch:88%;font-size:clamp(26px,3.6vw,46px);letter-spacing:-.03em;line-height:1.05;text-decoration:none;overflow-wrap:anywhere}
+.contact .big:hover{color:var(--light)}
+footer{font-family:var(--mono);font-size:12px;color:var(--ash);letter-spacing:.03em}
+
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .portrait{position:relative;height:auto;aspect-ratio:4/5;max-height:78vh;width:100%}
+  .caption{left:20px;right:20px;bottom:18px}
+  .col{gap:60px}
+  .job,.stack{grid-template-columns:1fr}
+  .when{padding-top:0}
+  body{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.links a{transition:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <aside class="portrait" id="portrait" aria-label="Portrait of Vinicius Souza">
+    <img class="dim" src="portrait.jpg" alt="Vinicius Souza standing in the dark with flowers projected over him in light">
+    <img class="lit" src="portrait.jpg" alt="" aria-hidden="true">
+    <p class="caption">
+      <span><i class="dot"></i>Open to remote &amp; relocation</span>
+      <span>Belo Horizonte, BR · <time id="clock">UTC−3</time></span>
+    </p>
+  </aside>
+
+  <main>
+    <div class="col">
+
+      <div class="intro">
+        <p class="eyebrow">Backend engineer · 11+ years</p>
+        <h1>Vinicius <span>Souza</span></h1>
+        <p class="role">I build backend systems that stay up when everyone shows up at once.
+          <small>Go · Ruby · Elixir · distributed systems · reliability</small></p>
+        <p class="lead">Staff-level backend engineer. At Globo I built services for its web media platform, Globoplay streaming and GloboCDN, the largest private CDN in Latin America. At iFood I led chaos engineering on the paths that take orders for more than 100 million users.</p>
+        <ul class="links">
+          <li><a class="primary" href="mailto:hi@vsouza.com">hi@vsouza.com</a></li>
+          <li><a href="resume.pdf" download="Vinicius Souza - Backend Engineer.pdf">Download resume (PDF)</a></li>
+          <li><a href="https://github.com/vsouza">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/iamvsouza">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <section id="experience">
+        <p class="eyebrow"><b>01</b>Experience</p>
+        <h2>Where I have worked</h2>
+        <div class="jobs">
+
+          <article class="job now">
+            <p class="when">2025 – 2026</p>
+            <div>
+              <h3>Staff Software Engineer, Resilience</h3>
+              <p class="org">iFood · LatAm's leading food-tech platform · Remote</p>
+              <ul>
+                <li>Drove the chaos engineering practice on checkout, logistics and merchant paths, running fault-injection experiments in production on systems serving 100M+ users.</li>
+                <li>Built a k6-on-Kubernetes load-testing platform with a forensic post-mortem dashboard, so teams validate performance continuously.</li>
+                <li>Designed a Resilience Score on Databricks (coverage, maturity, execution quality, contract coverage) that teams use to prioritize reliability work.</li>
+                <li>Mentored engineers on distributed-systems failure modes and ran cross-team resilience sessions.</li>
+              </ul>
+              <p class="tags"><span>LitmusChaos</span><span>k6</span><span>Kubernetes</span><span>Databricks</span><span>SLO/SLI</span></p>
+            </div>
+          </article>
+
+          <article class="job">
+            <p class="when">2016 – 2025</p>
+            <div>
+              <h3>Staff Software Engineer, Web Media, Streaming &amp; CDN</h3>
+              <p class="org">Globo · Largest media group in Latin America · Rio de Janeiro</p>
+              <ul>
+                <li>Architected backend services on GCP for Globoplay streaming, serving 22M+ subscribers through World Cup and Olympics traffic spikes of 200× with no visible degradation.</li>
+                <li>Co-built GloboCDN (270 PoPs, 20 Tbps peak), writing edge logic in Go and Lua/OpenResty on petabyte-scale traffic.</li>
+                <li>Built services and APIs for the web media platform in Ruby on Rails and Elixir, backed by MongoDB.</li>
+                <li>Designed data layers on Cassandra and Redis Streams for playback, entitlement and recommendation pipelines.</li>
+                <li>Helped define capacity-planning and incident-response standards for tentpole live events.</li>
+              </ul>
+              <p class="tags"><span>Go</span><span>Ruby</span><span>Elixir</span><span>Lua / OpenResty</span><span>Cassandra</span><span>Redis Streams</span><span>MongoDB</span><span>GCP</span></p>
+            </div>
+          </article>
+
+          <article class="job">
+            <p class="when">2016</p>
+            <div>
+              <h3>Senior Software Engineer</h3>
+              <p class="org">LinCare · Start-Up Chile, IoT health wearables · Santiago</p>
+              <ul>
+                <li>Built real-time data pipelines in Go, Spark, Kinesis and Redshift for sensor data from elderly-monitoring wearables, owning the system end to end.</li>
+              </ul>
+              <p class="tags"><span>Go</span><span>Spark</span><span>Kinesis</span><span>Redshift</span></p>
+            </div>
+          </article>
+
+          <article class="job">
+            <p class="when">2014 – 2016</p>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="org">Magazine Luiza / Luizalabs · E-commerce · São Paulo</p>
+              <ul>
+                <li>Built backend services for one of Brazil's largest e-commerce platforms, hardened for Black Friday traffic.</li>
+                <li>Implemented OAuth2/JWT authentication patterns across product squads.</li>
+              </ul>
+            </div>
+          </article>
+
         </div>
-       <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-        ga('create', 'UA-50755005-4', 'auto');
-        ga('send', 'pageview');
-      </script>
-    </body>
+      </section>
+
+      <section id="strengths">
+        <p class="eyebrow"><b>02</b>What I bring</p>
+        <h2>Why teams hire me</h2>
+        <div class="edges">
+          <div class="edge"><h3>Proven at broadcast scale</h3><p>My services carried the World Cup and the Olympics for 22M+ subscribers.</p></div>
+          <div class="edge"><h3>Reliability built in</h3><p>Chaos experiments, load tests and SLOs. I break systems on purpose before production does.</p></div>
+          <div class="edge"><h3>From the edge to the data layer</h3><p>CDN edge logic, caching, APIs and distributed data stores. I can own the whole request path.</p></div>
+          <div class="edge"><h3>Clear communication</h3><p>I explain trade-offs to non-technical stakeholders and mentor other engineers.</p></div>
+        </div>
+      </section>
+
+      <section id="stack">
+        <p class="eyebrow"><b>03</b>Stack</p>
+        <h2>What I work with</h2>
+        <dl class="stack">
+          <dt>Languages</dt><dd>Go · Ruby · Elixir · Python · Lua · SQL</dd>
+          <dt>Frameworks</dt><dd>Ruby on Rails · Phoenix · OpenResty</dd>
+          <dt>Data</dt><dd>PostgreSQL / PostGIS · MongoDB · Cassandra · Redis &amp; Redis Streams · Kafka · Spark · BigQuery</dd>
+          <dt>Infra</dt><dd>GCP · AWS · Kubernetes · Docker · Terraform · Nginx</dd>
+          <dt>Reliability</dt><dd>Chaos engineering · k6 load testing · SLO/SLI · Observability · Incident response</dd>
+        </dl>
+      </section>
+
+      <section id="more">
+        <p class="eyebrow"><b>04</b>Beyond work</p>
+        <div class="trio">
+          <div>
+            <h3>Open source</h3>
+            <p>Creator of <a href="https://github.com/vsouza/awesome-ios">awesome-ios</a><small>50K+ stars on GitHub</small></p>
+            <p>Docker images<small>800K+ pulls on Docker Hub</small></p>
+          </div>
+          <div>
+            <h3>Recognition</h3>
+            <p>Best Technical Solution<small>Railsbank Hackathon, London, 2016</small></p>
+            <p>Zend Certified PHP Engineer<small>2014</small></p>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <p>B.Sc. Information Systems<small>FUMEC University, in progress</small></p>
+            <p>Portuguese, English<small>Native, professional</small></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow"><b>05</b>Contact</p>
+        <a class="big" href="mailto:hi@vsouza.com">hi@vsouza.com</a>
+        <ul class="links">
+          <li><a href="resume.pdf" download="Vinicius Souza - Backend Engineer.pdf">Resume (PDF)</a></li>
+          <li><a href="https://github.com/vsouza">github.com/vsouza</a></li>
+          <li><a href="https://www.linkedin.com/in/iamvsouza">linkedin.com/in/iamvsouza</a></li>
+        </ul>
+        <footer>Vinicius Souza · vsouza.com</footer>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script>
+(function(){
+  // The light follows the pointer across the portrait.
+  var p=document.getElementById('portrait');
+  if(p && window.matchMedia('(hover:hover)').matches){
+    p.addEventListener('pointermove',function(e){
+      var r=p.getBoundingClientRect();
+      p.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+      p.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+    });
+    p.addEventListener('pointerleave',function(){p.style.removeProperty('--mx');p.style.removeProperty('--my');});
+  }
+  // Local time in Belo Horizonte, so recruiters see the overlap.
+  var c=document.getElementById('clock');
+  function tick(){
+    try{c.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'}).format(new Date())+' local';}catch(e){}
+  }
+  if(c){tick();setInterval(tick,30000);}
+})();
+</script>
+</body>
 </html>
